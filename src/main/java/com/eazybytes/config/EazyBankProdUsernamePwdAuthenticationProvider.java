@@ -1,3 +1,4 @@
+/*
 package com.eazybytes.config;
 
 import lombok.RequiredArgsConstructor;
@@ -39,3 +40,4 @@ public class EazyBankProdUsernamePwdAuthenticationProvider implements Authentica
         return (UsernamePasswordAuthenticationToken.class.isAssignableFrom(authentication));
     }
 }
+*/

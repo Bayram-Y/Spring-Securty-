@@ -1,3 +1,4 @@
+/*
 package com.eazybytes.config;
 
 import com.eazybytes.model.Customer;
@@ -29,3 +30,4 @@ public class EazyBankUserDetailsService implements UserDetailsService {
         return new User(customer.getEmail(), customer.getPwd(), authorities);
     }
 }
+*/
